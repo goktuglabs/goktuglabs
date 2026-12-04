@@ -1,5 +1,5 @@
 
-<h1 align="center">GÖKTUĞ LABS</h1>
+<h1 align="center">Hi, I'm Göktuğ 👋</h1>
 
 <h3 align="center">Python | Backend Development</h3>
 

@@ -8,13 +8,15 @@ I'm a Computer Programming student at Anadolu University looking for a **junior 
 
 ## Featured project · [FİRE](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
 
-**v0.2 Midnight Violet · In development**
+**v0.2 Midnight Violet · Working web app in development**
 
 What happens when an order draws stock from two batches at different prices? FİRE tracks the quantities used from each batch to calculate production cost. It connects customer recipes, orders and inventory with production loss calculations and PDF exports.
 
 A Flutter client calls a FastAPI REST API. The backend validates requests and uses SQLAlchemy to access SQLite records. The project report records **33 passing Python tests and 7 passing Flutter tests**. Cases include duplicate submissions, insufficient stock and PDF permissions. Field validation is still pending.
 
-[Explore the workflow and test results →](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
+[![FİRE dashboard with fictional production, sales and stock figures](https://raw.githubusercontent.com/goktuglabs/goktuglabs/main/projects/fire/demo.png)](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
+
+[View the desktop walkthrough, mobile web layout and test results →](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
 
 ## Technical skills
 
@@ -28,6 +30,8 @@ A Flutter client calls a FastAPI REST API. The backend validates requests and us
 | Additional project exposure | Flutter, Ollama, WASI |
 
 ## Other projects
+
+MIMIR and LOCAL AGENT include terminal demonstrations of working prototype components. KASA and BLACK SIGNAL show proposed flows only.
 
 | Project | Status | Focus |
 | --- | --- | --- |

@@ -11,10 +11,6 @@ flowchart LR
     A["Interview"] --> B["Player choice"] --> C["Relationship change"]
 ```
 
-![Illustrative example — Design sketch   /   Share a clue or hold it back?](demo.png)
-
-Synthetic illustration · No live records
-
 A proposed scene could let the player share a clue to earn trust while risking disclosure. A later interview could reflect that choice.
 
 ## Evidence and limits

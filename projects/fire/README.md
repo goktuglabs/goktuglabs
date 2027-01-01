@@ -10,7 +10,7 @@ The dashboard shows 16 kg of production and 5 kg of production loss. The next tw
 
 ![Dashboard, inventory batches and loss analysis in the running web app](tour.gif)
 
-[Dashboard](demo.png) · [Stock by batch](stock.png) · [Loss analysis](loss.png)
+[Dashboard](dashboard.png) · [Stock by batch](stock.png) · [Loss analysis](loss.png)
 
 ## Mobile web
 

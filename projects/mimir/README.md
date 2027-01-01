@@ -10,7 +10,7 @@ A fresh database starts empty. The Python memory module stores one fictional not
 
 ![MemoryStore records and recalls a fictional crate location, then forgets it](terminal.gif)
 
-[Static transcript](demo.png) · The animation replays commands and captured output from the memory module. This run uses no model inference.
+[Static transcript](memory.png) · The animation replays commands and captured output from the memory module. This run uses no model inference.
 
 ## Workflow
 

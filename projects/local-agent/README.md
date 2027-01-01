@@ -10,7 +10,7 @@ The Python runner checks the syntax of a disposable sample, displays its code an
 
 ![Python syntax check, approval prompt and successful test output](terminal.gif)
 
-[Static transcript](demo.png) · This animation replays the commands and output of a real test run in a temporary workspace. It demonstrates the test runner only. No model was called.
+[Static transcript](runner.png) · This animation replays the commands and output of a real test run in a temporary workspace. It demonstrates the test runner only. No model was called.
 
 ## Workflow
 

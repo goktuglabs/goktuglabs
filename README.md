@@ -14,7 +14,7 @@ What happens when an order draws stock from two batches at different prices? Fİ
 
 A Flutter client calls a FastAPI REST API. The backend validates requests and uses SQLAlchemy to access SQLite records. The project report records **33 passing Python tests and 7 passing Flutter tests**. Cases include duplicate submissions, insufficient stock and PDF permissions. Field validation is still pending.
 
-[![FİRE dashboard with fictional production, sales and stock figures](https://raw.githubusercontent.com/goktuglabs/goktuglabs/main/projects/fire/demo.png)](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
+[![FİRE dashboard with fictional production, sales and stock figures](https://raw.githubusercontent.com/goktuglabs/goktuglabs/main/projects/fire/dashboard.png)](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
 
 [View the desktop walkthrough, mobile web layout and test results →](https://github.com/goktuglabs/goktuglabs/tree/main/projects/fire)
 
